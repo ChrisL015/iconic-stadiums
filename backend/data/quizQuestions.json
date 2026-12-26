@@ -1,0 +1,52 @@
+[
+  {
+    "stadium": "Lambeau Field",
+    "hint": "No other NFL team has played in the same stadium for longer than this one's.",
+    "difficulty": "medium"
+  },
+  {
+    "stadium": "Soldier Field",
+    "hint": "Opened in 1924 beside Lake Michigan, with a modern seating area inside an old stone front.",
+    "difficulty": "medium"
+  },
+  {
+    "stadium": "AT&T Stadium",
+    "hint": "This stadium has a roof that opens and closes and a giant video screen.",
+    "difficulty": "medium"
+  },
+  {
+    "stadium": "Mercedes-Benz Stadium",
+    "hint": "The roof here opens like a camera lens.",
+    "difficulty": "medium"
+  },
+  {
+    "stadium": "Fenway Park",
+    "hint": "A 37-foot wall called the Green Monster stands in left field.",
+    "difficulty": "easy"
+  },
+  {
+    "stadium": "Wrigley Field",
+    "hint": "Ivy covers the brick outfield wall of the Friendly Confines.",
+    "difficulty": "easy"
+  },
+  {
+    "stadium": "Oracle Park",
+    "hint": "Home runs that land in McCovey Cove are called splash hits.",
+    "difficulty": "medium"
+  },
+  {
+    "stadium": "Coors Field",
+    "hint": "A row of purple seats marks exactly one mile above sea level.",
+    "difficulty": "easy"
+  },
+  {
+    "stadium": "Providence Park",
+    "hint": "Goals here are celebrated by cutting slices from a log.",
+    "difficulty": "hard"
+  },
+  {
+    "stadium": "Allianz Field",
+    "hint": "A standing section here is named the Wonderwall, after an Oasis song.",
+    "difficulty": "hard"
+  }
+]

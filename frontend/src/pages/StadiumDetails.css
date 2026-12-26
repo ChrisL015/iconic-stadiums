@@ -1,0 +1,207 @@
+.stadium-details {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.details-back {
+  color: #1d4ed8;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.details-back:hover {
+  text-decoration: underline;
+}
+
+.details-state {
+  max-width: 480px;
+  margin: 3rem auto;
+  text-align: center;
+}
+
+/* Image + main info */
+.details-hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(11, 29, 58, 0.15);
+}
+
+@media (min-width: 768px) {
+  .details-hero {
+    grid-template-columns: 1.1fr 1fr;
+  }
+}
+
+.details-hero__image img,
+.details-hero__placeholder {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  object-fit: cover;
+}
+
+.details-hero__placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(100deg, #0b1d3a 0%, #12366e 50%, #1d4ed8 100%);
+  color: #fff;
+  font-size: 5rem;
+  font-weight: 700;
+}
+
+.details-hero__body {
+  padding: 1.75rem;
+}
+
+.details-league {
+  display: inline-block;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.details-title {
+  margin: 0.6rem 0 0.2rem;
+  color: #0b1d3a;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.details-team {
+  margin-bottom: 1.25rem;
+  color: #475569;
+  font-size: 1.1rem;
+}
+
+.details-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.details-stats div {
+  padding: 0.65rem 0.75rem;
+  border-radius: 12px;
+  background: #f1f5f9;
+}
+
+.details-stats dt {
+  color: #64748b;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.details-stats dd {
+  margin: 0;
+  color: #0b1d3a;
+  font-weight: 700;
+}
+
+.details-description {
+  margin: 0;
+  color: #334155;
+}
+
+/* Sections below the hero */
+.details-section {
+  margin-top: 2.5rem;
+}
+
+.details-heading {
+  color: #0b1d3a;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.facts-group + .facts-group {
+  margin-top: 1.25rem;
+}
+
+.facts-group__title {
+  margin-bottom: 0.5rem;
+  color: #12366e;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.facts-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.facts-list__item {
+  padding: 0.85rem 1rem;
+  border-left: 4px solid #fbbf24;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(11, 29, 58, 0.08);
+}
+
+.facts-list__item + .facts-list__item {
+  margin-top: 0.6rem;
+}
+
+.facts-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+}
+
+.facts-form-card {
+  margin-bottom: 1.25rem;
+  padding: 1rem;
+  border-radius: 12px;
+  background: #eff6ff;
+}
+
+/* Related stadium cards */
+.related-card {
+  display: block;
+  overflow: hidden;
+  height: 100%;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 1px 6px rgba(11, 29, 58, 0.12);
+  color: inherit;
+  text-decoration: none;
+  transition: box-shadow 0.15s;
+}
+
+.related-card:hover,
+.related-card:focus-visible {
+  box-shadow: 0 6px 18px rgba(11, 29, 58, 0.2);
+}
+
+.related-card img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.related-card__body {
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem 1rem;
+}
+
+.related-card__body span {
+  color: #64748b;
+  font-size: 0.9rem;
+}

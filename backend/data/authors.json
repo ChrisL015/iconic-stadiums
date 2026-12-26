@@ -1,0 +1,32 @@
+[
+    {
+        "id": "author-1",
+        "name": "Connor Moroney",
+        "major": "Computer Engineering",
+        "year": "Senior",
+        "contribution": "Stadium Catalog Management and Quiz Question Management",
+        "pages": [
+            "Home",
+            "Stadium Explorer",
+            "Stadium Quiz",
+            "Admin Dashboard"
+        ],
+        "photo": "assets/images/authors-connor.jpg",
+        "bio": "A senior majoring in Computer Engineering. Has four years of internship experience as a full-stack developer (NodeJS & AngularJS)."
+    },
+    {
+        "id": "author-2",
+        "name": "Chris Lopez",
+        "major": "Software Engineering",
+        "year": "Junior",
+        "contribution": "Visited Stadiums Tracker and Stadium Fun Facts & History",
+        "pages": [
+            "Login / Signup",
+            "Stadium Details",
+            "Visited Stadiums",
+            "About & FAQ"
+        ],
+        "photo": "assets/images/authors-chris.jpg",
+        "bio": "A junior majoring in Software Engineering. At age 15 started to invest, scaled rapidly, and now runs a small tech company."
+    }
+]

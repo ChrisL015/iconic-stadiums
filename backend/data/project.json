@@ -1,0 +1,32 @@
+{
+  "course": "SE 3190: Construction of User Interfaces, Iowa State University",
+  "summary": "Iconic Stadiums is a full-stack web app for exploring famous stadiums from the NFL, MLB, and MLS. It started as our midterm website, which read everything from a static JSON file. For the final project we rebuilt it from scratch with a React frontend, a Node.js and Express REST API, and a MongoDB database, and added accounts, a visited-stadiums tracker, stadium fun facts, and a stadium quiz.",
+  "tools": ["React", "React Router", "Bootstrap", "Node.js", "Express", "MongoDB"],
+  "sources": [
+    {
+      "label": "Wikipedia: List of current NFL stadiums",
+      "url": "https://en.wikipedia.org/wiki/List_of_current_NFL_stadiums",
+      "usedFor": "NFL stadium names, teams, cities, capacities, and years built"
+    },
+    {
+      "label": "Wikipedia: List of current Major League Baseball stadiums",
+      "url": "https://en.wikipedia.org/wiki/List_of_current_Major_League_Baseball_stadiums",
+      "usedFor": "MLB stadium names, teams, cities, and years built"
+    },
+    {
+      "label": "MLB.com: Major League Ballpark Guides",
+      "url": "https://www.mlb.com/fans/ballpark-guides",
+      "usedFor": "MLB capacities and background for the descriptions (written in our own words)"
+    },
+    {
+      "label": "Sports Illustrated: A Complete List of MLS Stadiums (Barnaby Lane)",
+      "url": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+      "usedFor": "MLS stadium names, teams, cities, capacities, years built, and photos"
+    },
+    {
+      "label": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org",
+      "usedFor": "NFL and MLB stadium photos, shared under free licenses"
+    }
+  ]
+}

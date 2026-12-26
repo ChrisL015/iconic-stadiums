@@ -1,0 +1,52 @@
+[
+    {
+        "id": "faq-1",
+        "question": "What is Iconic Stadiums?",
+        "answer": "Iconic Stadiums is a web application that brings information about famous professional sports stadiums together in one place. You can explore stadiums from the NFL, MLB, and MLS, view their details, test your knowledge with a quiz, and track the stadiums you have visited."
+    },
+    {
+        "id": "faq-2",
+        "question": "Which leagues does the site cover?",
+        "answer": "The site covers three leagues: the NFL (football), MLB (baseball), and MLS (soccer). You can switch between them on the Stadium Explorer page."
+    },
+    {
+        "id": "faq-3",
+        "question": "How were the stadiums ranked?",
+        "answer": "The original stadiums are ranked within each league. The rankings are our team's own picks, based on each stadium's history, design, and fan experience. They are not official league rankings."
+    },
+    {
+        "id": "faq-4",
+        "question": "What information does each stadium card show?",
+        "answer": "Each card shows a photo of the stadium, its name, home team, city, seating capacity, and the year it was built. Open a stadium to see more details and fun facts."
+    },
+    {
+        "id": "faq-5",
+        "question": "Why doesn't a stadium appear on more than one league page?",
+        "answer": "Each stadium is listed only once. Some stadiums are shared by teams from different leagues, but each is filed under a single league."
+    },
+    {
+        "id": "faq-6",
+        "question": "Which stadium on the site holds the most fans?",
+        "answer": "MetLife Stadium, home of the New York Giants and New York Jets, holds the most fans of any stadium on the site, with a capacity of 82,500."
+    },
+    {
+        "id": "faq-7",
+        "question": "Which stadium on the site is the oldest?",
+        "answer": "Fenway Park, home of the Boston Red Sox, opened in 1912. It is the oldest stadium on the site and the oldest ballpark in Major League Baseball."
+    },
+    {
+        "id": "faq-8",
+        "question": "Where does the stadium information come from?",
+        "answer": "Stadium details come from Wikipedia, MLB.com's official ballpark guides, and a Sports Illustrated article on MLS stadiums. All descriptions were written in our own words."
+    },
+    {
+        "id": "faq-9",
+        "question": "Where do the stadium photos come from?",
+        "answer": "The NFL and MLB photos come from Wikimedia Commons and are shared under free licenses. The MLS photos come from a Sports Illustrated article. Every photo is credited in our citation file."
+    },
+    {
+        "id": "faq-10",
+        "question": "Who built this website?",
+        "answer": "Iconic Stadiums was built by Connor Moroney and Chris Lopez (Team PL2) for SE 3190: Construction of User Interfaces at Iowa State University. You can learn more about us on the About & FAQ page."
+    }
+]
