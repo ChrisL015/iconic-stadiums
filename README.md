@@ -65,11 +65,12 @@ All responses are JSON. Errors return `{ "message": "..." }` with a matching sta
 ```bash
 cd backend
 cp .env.example .env
+# open .env and fill in JWT_SECRET and ADMIN_PASSWORD
 npm install
 npm run seed
 npm run dev
 ```
-- `.env` holds the port, database address, JWT secret, and the admin account the seed creates. The defaults work for local use.
+- `.env` holds the port, database address, JWT secret, and the admin account the seed creates. Fill in `JWT_SECRET` and `ADMIN_PASSWORD` yourself before running the seed; the other defaults work for local use. To make a random JWT secret, run `node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"`.
 - `npm run seed` loads the stadiums, FAQs, authors, quiz questions, project info, and images into the `iconic_stadiums` database and creates the admin account. Running it again only adds what is missing.
 - `npm run seed -- --reset` clears the stadiums, facts, visits, quiz questions, FAQs, authors, project info, and images first, then reloads them. User accounts are kept. Use this if you seeded an older version of the data, since a plain `npm run seed` does not update records that already exist.
 - The API runs at **http://localhost:8080** (check **http://localhost:8080/api/health**).
@@ -86,7 +87,7 @@ Open **http://localhost:5173**.
 ### Admin login
 After seeding, log in with the admin account from `backend/.env`:
 - Email: `admin@example.com`
-- Password: `password`
+- Password: the `ADMIN_PASSWORD` you chose
 
 Any account created through the Sign up page is a regular user.
 
@@ -95,5 +96,5 @@ Any account created through the Sign up page is a regular user.
 - Stadium and author photos are stored in MongoDB and served by the backend, so images only appear after `npm run seed`.
 - Quiz scores are not saved.
 - Each user can mark a stadium as visited once; visit dates cannot be in the future, and ratings go from 0.5 to 5 in half-star steps.
-- The example JWT secret and admin password in `.env.example` are for local development only.
+- No passwords are stored in this repo. `backend/.env` holds yours and is ignored by git.
 - Data sources and image credits are listed on the About & FAQ page.
