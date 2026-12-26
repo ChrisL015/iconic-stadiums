@@ -1,6 +1,6 @@
 # PL_2: Iconic Stadiums
 
-A full-stack web app for exploring iconic NFL, MLB, and MLS stadiums, built for SE/COM S 3190 (Construction of User Interfaces) at Iowa State University.
+A full-stack web app for exploring iconic NFL, MLB, and MLS stadiums, at Iowa State University.
 
 ---
 
